@@ -1,0 +1,40 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campusly | School management</title>
+<link rel="stylesheet" href="{% static 'school/home.css' %}">
+<script defer src="{% static 'school/campus.js' %}"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="{% url 'home' %}"><svg width="42" height="38" viewBox="0 0 42 38" aria-hidden="true"><path fill="#2456eb" d="M0 13 21 2l21 11-21 11zm8 7 13 7 13-7v9q-13 11-26 0zm30-4h3v13h-3z"/></svg>Campusly</a>
+<a class="login" href="{% url 'admin:index' %}">Admin login ↗</a>
+</header>
+<main>
+<section>
+<div>
+<small>School management system</small>
+<h1>Your school,<br><span>all in one place.</span></h1>
+<p>Explore a school day, from morning attendance to the last class on the timetable.</p>
+<a class="button" href="#preview">Explore campus <b>↓</b></a>
+</div>
+<figure>
+<canvas width="1400" height="1200" aria-label="A miniature school with a clock tower, trees and a courtyard"></canvas>
+<button id="rotate" aria-label="Rotate campus view">↻ &nbsp; Rotate view</button>
+</figure>
+</section>
+<article id="preview">
+<small>Campus preview · Sample data</small>
+<h2>A day in Class 8A</h2>
+<div class="grid">
+<div><strong>Student records</strong><p>32 students</p>Class teacher · Ms Rao</div>
+<div><strong>Attendance</strong><p>30 present</p><progress value="30" max="32">30 of 32</progress> 2 absent</div>
+<div><strong>Timetable</strong><p>09:00 &nbsp; Science</p>Next · 10:00 Mathematics</div>
+</div>
+</article>
+</main>
+</body>
+</html>
