@@ -15,5 +15,3 @@ CSRF_COOKIE_SECURE = True
 DATABASES = {
     "default": dj_database_url.parse(os.environ["DATABASE_URL"]),
 }
-MIDDLEWARE = list(MIDDLEWARE)
-MIDDLEWARE.insert(1, "whitenoise.middleware.WhiteNoiseMiddleware")

@@ -1,3 +1,5 @@
 /staticfiles/
 __pycache__/
 /venv/
+.env
+.env.*
